@@ -6,7 +6,7 @@ All models have built-in sensitivity analysis for rate constants. No parameter p
 User specified information about the chemical reaction network.
 
 **ODE**  
-Single time-scale (stiff ODE solver) and two time-scale (algebraic differential equation) models
+Single time-scale (stiff ODE solver) and two time-scale (algebraic differential equation) models.
 
 **KMC_STS**  
 Single time-scale Gillespie model
