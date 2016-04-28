@@ -11,7 +11,7 @@ Single time-scale (stiff ODE solver) and two time-scale (algebraic differential 
 **KMC_STS**  
 Single time-scale Gillespie model
 
-**KMC_TTS**
+**KMC_TTS**  
 Two time-scale KMC simulation
 
 **Associated papers**
