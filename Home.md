@@ -1,13 +1,20 @@
 Welcome to the Multiscale-KMC-with-SA wiki!
 
-Single time scale ODE
+All models have built-in sensitivity analysis for rate constants. No parameter perturbations are needed.
 
-Two time scale ODE (differential algebraic equation)
+**Network**  
+User specified information about the chemical reaction network.
 
-Single time scale KMC
+**ODE**  
+Single time-scale (stiff ODE solver) and two time-scale (algebraic differential equation) models
 
-Two time scale KMC
+**KMC_STS**  
+Single time-scale Gillespie model
 
-Associated papers
+**KMC_TTS**
+Two time-scale KMC simulation
+
+**Associated papers**
+
 - [http://arxiv.org/abs/1509.03802](http://arxiv.org/abs/1509.03802)
 - [http://scitation.aip.org/content/aip/journal/jcp/142/4/10.1063/1.4905957](http://scitation.aip.org/content/aip/journal/jcp/142/4/10.1063/1.4905957)
