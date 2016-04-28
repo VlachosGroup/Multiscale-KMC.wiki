@@ -1,1 +1,0 @@
-Run models from a single m file. Analysis is automatic.
