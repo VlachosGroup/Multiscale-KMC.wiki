@@ -1,5 +1,5 @@
 **ODE**  
-Run models from a single m file. Analysis is automatic.
+- Run models from a single m file. Analysis is automatic.
 
 **Single time-scale**
 - Create many folders with different random seeds. Run the many jobs, preferably on the server. Use the analysis scripts to gather the data and process.  
