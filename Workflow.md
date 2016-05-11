@@ -1,5 +1,6 @@
-**ODE (STS or TTS)**  
+**ODE**  
 - Run models from a single m file. Analysis is automatic.
+- Same procedure for STS or TTS
 
 **Single time-scale KMC**
 - Create many folders with different random seeds. Run the many jobs, preferably on the server. Use the analysis scripts to gather the data and process.  
