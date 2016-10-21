@@ -1,6 +1,6 @@
 Welcome to the Multiscale-KMC-with-SA wiki!
 
-<img src="http://i.imgur.com/B8DVZbc.png" width="450">
+<img src="http://i.imgur.com/B8DVZbc.png" width="200">
 
 This project contains four methods for simulating a chemical reaction network. Each is either deterministic or stochastic and has either one or two time scales. The methods are summarized in the following table.
 
