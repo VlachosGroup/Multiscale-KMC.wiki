@@ -3,7 +3,7 @@ Welcome to the Multiscale-KMC-with-SA wiki!
 This project contains four methods for simulating a chemical reaction network. Each is either deterministic or stochastic and has either one or two time scales. The methods are summarized in the following table.
 
 | F | Single time-scale | Two time-scale |
-| ---- | --- |
+| --- | --- |
 | Deterministic | ordinary differential equation (ODE) | algebraic differential equation (ADE) |
 | Stochastic | stochastic simulation algorithm (SSA) | multiscale SSA |
 
