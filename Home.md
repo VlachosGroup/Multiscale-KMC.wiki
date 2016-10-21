@@ -1,13 +1,13 @@
 Welcome to the Multiscale-KMC-with-SA wiki!
 
-All models have built-in sensitivity analysis for rate constants. No parameter perturbations are needed.
+This project contains four methods for simulating a chemical reaction network. Each is either deterministic or stochastic and has either one or two time scales. The methods are summarized in the following table.
 
-| Folder | Contents |
-| --- | --- |
-| Network | User specified information about the chemical reaction network. |
-| ODE | Single time-scale (stiff ODE solver) and two time-scale (algebraic differential equation) models. |
-| KMC_STS | Single time-scale Gillespie model |
-| KMC_TTS | Two time-scale KMC simulation |
+|  | Single time-scale | Two time-scale |
+| ---- | --- |
+| Deterministic | ordinary differential equation (ODE) | algebraic differential equation (ADE) |
+| Stochastic | stochastic simulation algorithm (SSA) | multiscale SSA |
+
+All models have built-in sensitivity analysis for the dependence of species populations on the rate constants. No parameter perturbations are needed. The deterministic models use a set of adjoint ODEs to compute the sensitivities. The stochastic methods use either the single-scale or multiscale likelihood ration methods.
 
 ### References
 * [A. Hashemi, M. Nunez, P. Plechac, D.G. Vlachos, “Stochastic Averaging and Sensitivity Analysis for Two Scale Reaction Networks” Journal of Chemical Physics 144, 074104 (2016)](http://arxiv.org/abs/1509.03802)  
