@@ -8,4 +8,5 @@
 * Create sample data for KMC STS
 
 ### Long term
-* Port the STS and TTS KMC implementations into Fortran for speed (perform parallel runs with MPI)
+* Port the STS and TTS KMC implementations into Fortran or C++ for speed
+* Parallelize KMC replicate runs with (parfor in Matlab or MPI)
