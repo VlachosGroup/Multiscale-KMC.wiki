@@ -1,12 +1,4 @@
-### Short term
-* Create a demonstration file script which runs many KMCs and post-processes them (even if in principle it would take long to do this on a single computer)
-* Read reaction network and rate information from an input file rather than a Matlab file
-* Implement analysis for KMC STS
-* Implement error handling: if there is no equilibrium with choice of microscale reactions (or there are none)
+* Use file IO for input file. Provide a few sample input files.
 * Include a latex document with a simple example worked out (with data). There is an example in Research_Files/Thesis/MultiscaleSA
-* Post example output on google drive and share the link here.
-* Create sample data for KMC STS
-
-### Long term
-* Port the STS and TTS KMC implementations into Fortran or C++ for speed
-* Parallelize KMC replicate runs with (parfor in Matlab or MPI)
+* Port the STS and TTS KMC implementations into C++ for speed
+* Parallelize KMC replicate runs with MPI
