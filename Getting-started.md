@@ -1,5 +1,7 @@
 ### Compiling
-* Put the C++ files and makefile in the same folder,
+* Ensure that you have the right compiler [command for this?]
+* Put the C++ files and makefile in the same folder
+* Type make
 * This should generate the executable called MSA-KMC.x
 
 ### Running
