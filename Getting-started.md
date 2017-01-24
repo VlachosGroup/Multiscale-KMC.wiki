@@ -1,9 +1,10 @@
 ### Compiling
-* Make sure you have the right C++ compiler
-* Compile with [command]
+* Put the C++ files and makefile in the same folder,
+* This should generate the executable called MSA-KMC.x
 
-### Running an example
-* Choose the number of processors.
-* Point it at the executable
-* Put your submission script and input file in the same folder
-* Submit the submission script (will be different on different machines)
+### Running
+* Put the .qs file and the input file in the same folder
+* Go into the .qs file and choose the number of processors
+* Also in the input file, put the directory of the executable
+* Run by typing qsub mpi_cpp.qs
+* If you are not on Farber, configure your parallel environment and use the command mpiexec -n MSA-KMC.x
