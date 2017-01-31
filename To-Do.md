@@ -1,2 +1,2 @@
 * Implement TTS version of the KMC.
-* Provide an examples with data.
+* Provide an example with data.
