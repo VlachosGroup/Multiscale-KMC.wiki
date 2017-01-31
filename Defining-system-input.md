@@ -1,0 +1,1 @@
+Here we tell you how to set up your KMC system in input.txt.
