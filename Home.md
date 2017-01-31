@@ -3,7 +3,7 @@ Welcome to the Multiscale-KMC-with-SA wiki!
 All models have built-in sensitivity analysis for the dependence of species populations on the rate constants. No parameter perturbations are needed. The stochastic methods use either the single-scale or multiscale likelihood ratio methods.
 
 ### Features in final version
-* Implemented C++
+* Implemented in C++
 * Replicate trajectories parallelized with MPI
 * Input/output file interface
 * Mass action kinetics, well mixed
