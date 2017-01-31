@@ -1,12 +1,12 @@
 ### Compiling
-* Ensure that you have the right compiler [command for this?]
-* Put the C++ files and makefile in the same folder
-* Type make
+* Go into the folder with the C++ files and makefile.
+* Type ```make```
 * This should generate the executable called MSA-KMC.x
 
-### Running
-* Put the .qs file and the input file in the same folder
+### Running with mpiexec
+* Define your system in the input.txt file.
+* Run accross n processors using ```mpiexec -n MSA-KMC.x```
+
+### Running on Squidward
 * Go into the .qs file and choose the number of processors
-* Also in the input file, put the directory of the executable
-* Run by typing qsub mpi_cpp.qs
-* If you are not on Farber, configure your parallel environment and use the command mpiexec -n MSA-KMC.x
+* Run by typing ```qsub mpi_cpp.qs```
