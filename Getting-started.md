@@ -1,12 +1,6 @@
-### Compiling
-* Go into the folder with the C++ files and makefile.
-* Type ```make```
-* This should generate the executable called MSA-KMC.x
-
-### Running with mpiexec
-* Define your system in the input.txt file.
-* Run accross n processors using ```mpiexec -n MSA-KMC.x```
-
-### Running on Squidward
-* Go into the .qs file and choose the number of processors
-* Run by typing ```qsub mpi_cpp.qs```
+* Download or clone the repository.
+* Navigate to the folder with the version you want to run. Serial_run has the serial version while MPI_run has the parallel version.
+* Type ```make``` to compile. This will generate an executable called MSA-KMC.x
+* Open the input file network.in and modify it to the system you want to run. See the input file format page for this.
+* Run the executable. The parallel version must be run with ```mpiexec -n MSA-KMC.x```, where ```n``` is the number of processors.
+* On squidward.che.udel.edu, it can be submitted as a batch job using ```qsub submit_serial.qs``` for the serial version or ```qsub mpi_cpp.qs``` for the parallel version.
