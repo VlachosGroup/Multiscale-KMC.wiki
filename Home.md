@@ -2,12 +2,12 @@ Welcome to the Multiscale-KMC-with-SA wiki!
 
 All models have built-in sensitivity analysis for the dependence of species populations on the rate constants. No parameter perturbations are needed. The stochastic methods use either the single-scale or multiscale likelihood ratio methods.
 
-### Features in final version
+### Features
 * Implemented in C++
 * Replicate trajectories parallelized with MPI
 * Input/output file interface
 * Mass action kinetics, well mixed
-* One and two time-scale options
+* One and two time-scale options (two time-scale version under development)
 
 ### References
 * [A. Hashemi, M. Nunez, P. Plechac, D.G. Vlachos, “Stochastic Averaging and Sensitivity Analysis for Two Scale Reaction Networks” Journal of Chemical Physics 144, 074104 (2016)](http://arxiv.org/abs/1509.03802)  
