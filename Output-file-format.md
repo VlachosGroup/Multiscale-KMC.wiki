@@ -4,3 +4,5 @@ The output file in our example looks like
 2
 3
 ...
+
+Graph the output for an example.
