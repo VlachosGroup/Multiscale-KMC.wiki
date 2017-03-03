@@ -14,3 +14,9 @@ Here we tell you how to set up your KMC system in input.txt. Examples are provid
 | write trajectory data | flag | Include this flag if you want to write output files for each individual trajectory. This will take up a lot of storage and slow down your calculation. Best used for debugging purposes. |
 | two time scale | flag | Include this flag to activate two time scale mode. |
 | Fast reactions | integer | Each line afterwards consists of pairs of forward and reverse reactions to be labeled as fast |
+
+```
+Example input file text
+
+another line
+```
