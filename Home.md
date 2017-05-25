@@ -2,7 +2,7 @@ Welcome to the Multiscale-KMC-with-SA wiki!
 
 All models have built-in sensitivity analysis for the dependence of species populations on the rate constants. No parameter perturbations are needed. The stochastic methods use either the single-scale or multiscale likelihood ratio methods.
 
-[Imgur](http://i.imgur.com/5ROh9m1.png)
+![Imgur](http://i.imgur.com/5ROh9m1.png)
 
 ### Features
 * Implemented in C++
